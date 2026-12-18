@@ -1,0 +1,11 @@
+{
+  "name": "repro-supabase-mcp-uri-template-origin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@supabase/mcp-utils": "0.12.0"
+  }
+}
