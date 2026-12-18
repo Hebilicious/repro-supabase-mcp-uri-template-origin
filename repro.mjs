@@ -60,9 +60,10 @@ for (let i = 0; i < mismatches.length; i++) {
   const response = await sendRequest(i + 3, 'resources/read', { uri });
   console.log(`${name} (${uri}) =>`, JSON.stringify(response));
   try {
-    assert.ok(
-      'error' in response,
-      `Expected resource-not-found error for ${name}, got result: ${JSON.stringify(response.result)}`,
+    assert.equal(
+      response.result?.isError,
+      true,
+      `Expected resource-not-found error (isError: true) for ${name}, got: ${JSON.stringify(response.result)}`,
     );
   } catch (error) {
     failed = true;
