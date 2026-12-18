@@ -26,5 +26,5 @@ With `@supabase/mcp-utils@0.12.0`, all three mismatched URIs match the template 
 
 ## Fix
 
-- Fork issue: https://github.com/Hebilicious/mcp/issues/1
-- Fork pull request: https://github.com/Hebilicious/mcp/pull/2
+- Fork issue: https://github.com/Hebilicious/supabase-mcp/issues/1
+- Fork pull request: https://github.com/Hebilicious/supabase-mcp/pull/2
