@@ -24,7 +24,7 @@ npm install && npm run repro
 
 With `@supabase/mcp-utils@0.12.0`, all three mismatched URIs match the template and return `{"userId":"123"}`. The command exits with code `1`.
 
-## Fix
+## Links
 
-- Fork issue: https://github.com/Hebilicious/supabase-mcp/issues/1
-- Fork pull request: https://github.com/Hebilicious/supabase-mcp/pull/2
+- Upstream issue: https://github.com/supabase/mcp/issues/767
+- Upstream pull request: https://github.com/supabase/mcp/pull/768
